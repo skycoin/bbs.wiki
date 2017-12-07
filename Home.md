@@ -9,4 +9,4 @@ Welcome to the Skycoin BBS wiki!
 
 ## Articles
 
-* [Setting up a Skycoin BBS Node.](/Setting-up-a-Skycoin-BBS-Node)
+* [Setting up a Skycoin BBS Node.](skycoin/bbs/wiki/Setting-up-a-Skycoin-BBS-Node)
