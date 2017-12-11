@@ -1,4 +1,4 @@
-This article will describe the process of setting up a BBS node that supports the hosting of boards. Other users can interact with the provided boards via a web-interface thin client hosted by the node.
+This article will describe the process of setting up a BBS node (v5.*) that supports the hosting of boards. Other users can interact with the provided boards via a web-interface thin client hosted by the node.
 
 ## Preparation steps
 
