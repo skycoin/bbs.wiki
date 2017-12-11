@@ -15,7 +15,7 @@ The export endpoint is at `127.0.0.1:{http-port}/api/admin/board/export` with th
 | `board_public_key` | `033fe5d17813a7f55a825772e9b3050096f3fc5d4d71737d6b869410e7a970a0a4` | Public key of the board to export.   |
 | ` file_name`       | `exported_board_1`                       | Name of the file to export board to. |
 
-This endpoint can easily be called using the following executable:  https://github.com/skycoin/bbs/tree/master/cmd/v4export
+This endpoint can easily be called using the following executable:  https://github.com/skycoin/bbs/tree/master/cmd/v4export .
 
 Note that exported boards are stored in `{config-dir}/exports` with the file extension `.export` , where `{config-dir}` is determined by the flag `-config-dir`. By default, `{config-dir}` is set as `$HOME/.skybbs`.
 
