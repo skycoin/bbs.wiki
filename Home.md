@@ -9,5 +9,7 @@ Welcome to the Skycoin BBS wiki!
 
 ## Articles
 
-* [Setting up a Skycoin BBS Node (v5.*).](Setting-up-a-Skycoin-BBS-Node)
+* [Setting up a Skycoin BBS Node (v5.x).](Setting-up-a-Skycoin-BBS-Node)
+* [Importing/Exporting Boards(v4.x, v5.x).](Exporting-Boards)
+
 
