@@ -11,16 +11,17 @@ First, we need to have access to the `bbsnode` and `bbscli` binaries. Installati
 
 For this example, we want to run the node with the following configurations:
 
+* The node to be publicly accessible (so that other nodes can easily find your hosting and subscribed boards via messenger).
 * Configuration and data files are to be stored under `$HOME/.skybbs`.
 * RPC port (used for command-line interface) is to be set as `8996`.
-* We will have the node connect to one messenger server, at address `messenger.skycoin.net:8080`.
+* We will have the node connect to one messenger server, at address `35.227.102.45:8005`.
 * The web interface thin client will be served via port `8080`.
 * The web interface static files will be served via `$GOPATH/github.com/skycoin/bbs/static/dist`.
 
 Hence, the `bbsnode` will be exectuted with the following options:
 
 ```text
-$ bbsnode --config-dir="${HOME}/.skybbs" --rpc-port=8996 --enforced-messenger-addresses="messenger.skycoin.net:8080" --web-port=8080 --web-gui-dir="${GOPATH}/github.com/skycoin/bbs/static/dist"
+$ bbsnode --public=true --config-dir="${HOME}/.skybbs" --rpc-port=8996 --enforced-messenger-addresses="35.227.102.45:8005" --web-port=8080 --web-gui-dir="${GOPATH}/github.com/skycoin/bbs/static/dist"
 ```
 
 Users can access your thin client via port `8080`. However, no boards are hosted at this point.
