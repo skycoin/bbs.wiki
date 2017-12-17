@@ -10,6 +10,7 @@ Welcome to the Skycoin BBS wiki!
 ## Articles
 
 * [Setting up a Skycoin BBS Node (v5.x).](Setting-up-a-Skycoin-BBS-Node)
-* [Importing/Exporting Boards(v4.x, v5.x).](Exporting-Boards)
+* [Importing/Exporting Boards (v4.x, v5.x).](Exporting-Boards)
+* [Content Submission API Documentation (v5.0)](Content-Submission-Process)
 
 
