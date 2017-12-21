@@ -21,7 +21,7 @@ For this example, we want to run the node with the following configurations:
 Hence, the `bbsnode` will be exectuted with the following options:
 
 ```text
-$ bbsnode --public=true --config-dir="${HOME}/.skybbs" --rpc-port=8996 --enforced-messenger-addresses="35.227.102.45:8005" --web-port=8080 --web-gui-dir="${GOPATH}/github.com/skycoin/bbs/static/dist"
+$ bbsnode --public=true --config-dir="${HOME}/.skybbs" --rpc-port=8996 --enforced-messenger-addresses="35.227.102.45:8005" --web-port=8080 --web-gui-dir="${GOPATH}/src/github.com/skycoin/bbs/static/dist"
 ```
 
 Users can access your thin client via port `8080`. However, no boards are hosted at this point.
